@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portofolio pribadi — karya, keahlian, dan kontak." />
+  <title>Davin — Portofolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="logo" aria-label="Beranda">
+        <span class="logo-mark">&lt;/&gt;</span>
+        <span class="logo-text">Davin<span class="accent"> Simamora</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">Tentang</a>
+        <a href="#skills">Keahlian</a>
+        <a href="#projects">Proyek</a>
+        <a href="#experience">Pengalaman</a>
+        <a href="#contact" class="nav-cta">Kontak</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Ganti tema">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy reveal">
+          <span class="badge">Terbuka untuk kolaborasi</span>
+          <h1>Halo, saya <span class="accent">Davin Simamora</span></h1>
+          <p class="role">Full-Stack Developer &amp; UI Enthusiast</p>
+          <p class="lead">
+            Saya membangun produk digital yang cepat, rapi, dan enak dipakai —
+            dari antarmuka yang bersih sampai backend yang andal.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Lihat Proyek</a>
+            <a href="#contact" class="btn btn-ghost">Hubungi Saya</a>
+          </div>
+          <div class="socials">
+            <a href="https://github.com/Davinsimamora99" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">GH</a>
+            <a href="https://www.linkedin.com/in/davin-simamora" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">IN</a>
+            <a href="https://instagram.com/davinsimamora29" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">IG</a>
+            <a href="mailto:davinsimamora3@gmail.com" aria-label="Email" title="Email">@</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="avatar-card">
+            <div class="avatar-ring">
+              <div class="avatar-inner">
+                <img src="assets/davin.jpg" alt="Foto Davin Simamora" class="avatar-photo" />
+              </div>
+            </div>
+            <div class="code-chip chip-1">const build = () =&gt; 'ship it'</div>
+            <div class="code-chip chip-2">&lt;UI /&gt;</div>
+            <div class="code-chip chip-3">API · DB · Deploy</div>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Gulir ke bawah">
+        <span></span>
+      </a>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">01 — Tentang</span>
+          <h2>Tentang Saya</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              Saya seorang developer yang suka mengubah ide menjadi produk nyata.
+              Fokus saya ada di pengalaman pengguna, performa, dan kode yang
+              mudah dirawat.
+            </p>
+            <p>
+              Selama beberapa tahun terakhir saya mengerjakan proyek web dan mobile
+              lintas industri — dari dashboard internal sampai aplikasi pelanggan.
+              Saya percaya detail kecil yang membuat sebuah produk terasa hebat.
+            </p>
+            <ul class="about-facts">
+              <li><strong>Lokasi</strong><span>Jakarta, Indonesia</span></li>
+              <li><strong>Fokus</strong><span>Web App &amp; UI Engineering</span></li>
+              <li><strong>Status</strong><span>Terbuka untuk proyek baru</span></li>
+            </ul>
+          </div>
+          <div class="about-stats reveal">
+            <div class="stat-card">
+              <span class="stat-num" data-count="5">0</span><span class="stat-suffix">+</span>
+              <p>Tahun pengalaman</p>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num" data-count="32">0</span><span class="stat-suffix">+</span>
+              <p>Proyek selesai</p>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num" data-count="18">0</span><span class="stat-suffix">+</span>
+              <p>Klien &amp; tim</p>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num" data-count="99">0</span><span class="stat-suffix">%</span>
+              <p>Kepuasan klien</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">02 — Keahlian</span>
+          <h2>Keahlian &amp; Tools</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-block reveal">
+            <h3>Frontend</h3>
+            <div class="chips">
+              <span class="chip">HTML</span><span class="chip">CSS</span>
+              <span class="chip">JavaScript</span><span class="chip">TypeScript</span>
+              <span class="chip">React</span><span class="chip">Next.js</span>
+              <span class="chip">Tailwind</span>
+            </div>
+          </div>
+          <div class="skill-block reveal">
+            <h3>Backend</h3>
+            <div class="chips">
+              <span class="chip">Node.js</span><span class="chip">Express</span>
+              <span class="chip">Python</span><span class="chip">PostgreSQL</span>
+              <span class="chip">MongoDB</span><span class="chip">Redis</span>
+            </div>
+          </div>
+          <div class="skill-block reveal">
+            <h3>Tools &amp; Lainnya</h3>
+            <div class="chips">
+              <span class="chip">Git</span><span class="chip">Docker</span>
+              <span class="chip">Figma</span><span class="chip">CI/CD</span>
+              <span class="chip">AWS</span><span class="chip">Linux</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">03 — Proyek</span>
+          <h2>Proyek Pilihan</h2>
+          <p class="section-sub">Beberapa karya yang paling saya banggakan.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-thumb thumb-1"><span>01</span></div>
+            <div class="project-body">
+              <h3>Platform E-Commerce</h3>
+              <p>Toko online multi-vendor dengan pembayaran, inventori, dan dashboard penjual.</p>
+              <div class="chips chips-sm">
+                <span class="chip">Next.js</span><span class="chip">Node</span><span class="chip">PostgreSQL</span>
+              </div>
+              <a href="#" class="project-link">Lihat detail →</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-thumb thumb-2"><span>02</span></div>
+            <div class="project-body">
+              <h3>Dashboard Analitik</h3>
+              <p>Visualisasi data real-time dengan chart interaktif dan ekspor laporan.</p>
+              <div class="chips chips-sm">
+                <span class="chip">React</span><span class="chip">D3.js</span><span class="chip">FastAPI</span>
+              </div>
+              <a href="#" class="project-link">Lihat detail →</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-thumb thumb-3"><span>03</span></div>
+            <div class="project-body">
+              <h3>Aplikasi Booking</h3>
+              <p>Sistem reservasi dengan kalender, notifikasi, dan pembayaran otomatis.</p>
+              <div class="chips chips-sm">
+                <span class="chip">Vue</span><span class="chip">Laravel</span><span class="chip">MySQL</span>
+              </div>
+              <a href="#" class="project-link">Lihat detail →</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-thumb thumb-4"><span>04</span></div>
+            <div class="project-body">
+              <h3>Design System</h3>
+              <p>Komponen UI reusable, tema dinamis, serta dokumentasi lengkap.</p>
+              <div class="chips chips-sm">
+                <span class="chip">Storybook</span><span class="chip">TypeScript</span><span class="chip">Figma</span>
+              </div>
+              <a href="#" class="project-link">Lihat detail →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">04 — Pengalaman</span>
+          <h2>Perjalanan Karier</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div class="timeline-content">
+              <span class="timeline-date">2023 — Sekarang</span>
+              <h3>Senior Frontend Engineer</h3>
+              <p class="timeline-org">Nama Perusahaan</p>
+              <p>Memimpin pengembangan design system dan meningkatkan performa aplikasi inti.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div class="timeline-content">
+              <span class="timeline-date">2021 — 2023</span>
+              <h3>Full-Stack Developer</h3>
+              <p class="timeline-org">Nama Perusahaan</p>
+              <p>Membangun fitur end-to-end, dari API sampai antarmuka pengguna.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div class="timeline-content">
+              <span class="timeline-date">2019 — 2021</span>
+              <h3>Frontend Developer</h3>
+              <p class="timeline-org">Nama Perusahaan</p>
+              <p>Mengembangkan web app responsif dan berkolaborasi erat dengan tim desain.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-inner reveal">
+        <span class="eyebrow">05 — Kontak</span>
+        <h2>Mari bangun sesuatu bersama.</h2>
+        <p>Punya proyek, ide, atau sekadar ingin menyapa? Kirim pesan.</p>
+        <div class="contact-actions">
+          <a href="mailto:davinsimamora3@gmail.com" class="btn btn-primary">davinsimamora3@gmail.com</a>
+          <a href="#" class="btn btn-ghost">Unduh CV</a>
+        </div>
+        <div class="socials socials-center">
+          <a href="https://github.com/Davinsimamora99" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">GH</a>
+          <a href="https://www.linkedin.com/in/davin-simamora" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">IN</a>
+          <a href="https://instagram.com/davinsimamora29" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">IG</a>
+          <a href="mailto:davinsimamora3@gmail.com" aria-label="Email" title="Email">@</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Davin Simamora — Dibuat dengan HTML, CSS, dan JavaScript.</p>
+      <a href="#home" class="back-top">↑ Kembali ke atas</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
